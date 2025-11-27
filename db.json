@@ -1,0 +1,20 @@
+{
+  "complaints": [
+    {
+      "id": "1",
+      "title": "Street light not working",
+      "description": "Near community park",
+      "status": "Open",
+      "category": "Electricity",
+      "priority": "High"
+    },
+    {
+      "id": "8696",
+      "title": "Garbage not collected",
+      "description": "Dustbin overflowing",
+      "status": "Open",
+      "category": "Sanitation",
+      "priority": "Medium"
+    }
+  ]
+}
